@@ -1,0 +1,74 @@
+.hidden{
+    display: none;
+}
+body{
+    background-color:rgb(230, 154, 154);
+}
+.category-card{
+    justify-self: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 500px;
+    height: 100px;
+    background-color: aliceblue;
+    display:grid;
+}
+label{
+    display: flex;
+    justify-self: center;
+}
+.card-countdown{
+    justify-self: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 50px;
+    height: 50px;
+    background-color: aliceblue;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.card-question{
+    justify-self: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: auto;
+    height: auto;
+    background-color: aliceblue;
+}
+.card-score{
+    justify-self: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: 500px;
+    height: auto;
+    background-color: rgb(232, 244, 157);
+    display: flex;
+    justify-content: center;
+}
+.correcto{
+    justify-self: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: auto;
+    height: auto;
+    background-color: rgb(134, 240, 134);
+}
+.incorrecto{
+    justify-self: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: auto;
+    height: auto;
+    background-color: rgb(246, 132, 132);
+}
+.no-elegido{
+    justify-self: center;
+    border: 2px solid black;
+    border-radius: 5px;
+    width: auto;
+    height: auto;
+    background-color: rgb(180, 175, 175);
+}

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trivias</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div id="category-card" class="category-card">
+        <label for="selecter-theme">Seleccione una categoría</label> <br>
+        <select name="selecter-theme" id="select-theme">
+            <option value="">-- Seleccionar --</option>
+            <option value="Historia">Historia</option>
+            <option value="Geografía">Geografia</option>
+            <option value="Ciencia">Ciencia</option>
+            <option value="Deportes">Deportes</option>
+            <option value="Tecnología">Tecnologia</option>
+            <option value="Matemática">Matemática</option>
+        </select> <br>
+        <button id="btn-theme">Aceptar</button>
+    </div>
+
+    <div id="card-question" class="hidden">
+        <div id="show-question">
+
+        </div>
+        <div id="show-answers">
+
+        </div>
+        
+    </div>
+    <div id="card-countdown" class="hidden">
+        <div id="show-countdown">
+
+        </div>
+    </div>
+
+    <div id="card-feedback" class="hidden">
+        <div id="show-feedback">
+
+        </div>
+    </div>
+
+    <div id="card-score" class="hidden">
+        <div id="show-score">
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
