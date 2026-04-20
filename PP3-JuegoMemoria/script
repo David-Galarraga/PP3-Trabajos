@@ -1,0 +1,94 @@
+const cardTablero = document.getElementById("card-tablero"); 
+const emoticonCard = document.getElementById("emoticon-card");
+async function getData() { // para obtener los datos a usar
+    try {
+        const response = await fetch(`emojis.json`);
+        if (!response.ok) {
+            throw new Error(`Error de HTTP! estado: ${response.status}`);
+        }
+        const data = await response.json();
+        
+        var newGame = new Juego();
+        newGame.loadGame(data);
+        newGame.set();
+
+    } catch (error) {
+        console.log(`Hubo un error`, error);
+    }
+}
+
+class Emoji{
+    constructor (nombre,estado,emoticon) {
+        this.nombre = nombre;
+        this.estado = estado;
+        this.emoticon = emoticon;
+    }
+    
+    visible(){
+        if (this.estado !=='visible') {
+            emoticonCard.classList.remove("emoticon-card");
+            emoticonCard.classList.add('oculto');
+        }
+    }
+    
+}
+
+class Tablero {
+    constructor(data) {
+        this.data = data;
+    }
+
+    makeTable(data) {
+        console.log(data);
+        let arrayEmojis = [];
+
+        data.forEach(emo => {
+            var newEmoji = new Emoji(emo.nombre, emo.estado, emo.emoticon);
+            arrayEmojis.push(emo);
+
+        });
+
+        arrayEmojis.sort(() => Math.random() - 0.5);
+        const chunkSize = 10;
+        const result = [];
+
+        for (let i = 0; i < 5; i++) {
+            result.push(arrayEmojis.slice(i, i + chunkSize));
+        }
+
+        result.forEach(tanda => {
+            tanda.forEach(emo => {
+                cardTablero.innerHTML += `
+                <div class="memory-card">
+                    <h1 class="emoticon-card" class="oculto">${emo.emoticon}</h1>
+                </div>
+                `;
+            });
+            cardTablero.innerHTML += `<br>`;
+        }); 
+    }
+
+}
+
+getData();
+
+class Juego {
+    constructor(data) {
+        this.data = data;
+    }
+
+    loadGame(data) {
+        var newTablero = new Tablero(data);
+        newTablero.makeTable(data);
+    }
+
+    set(){
+        emoticonCard.addEventListener('click', () => {
+            newEmoji.visible();
+        })
+    }
+
+}
+
+
+

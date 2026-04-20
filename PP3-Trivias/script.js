@@ -70,15 +70,13 @@ function searchTheme(data) { // buscar 5 preguntas de la categoria elegida
         categoryCard.classList.remove(`category-card`); 
         categoryCard.classList.add(`hidden`); 
 
-
         cardQuestion.classList.remove(`hidden`);
         cardQuestion.classList.add(`card-question`)
-        
+
         // guarda el valor del select elegido
         const chosenTheme = data.categorias.find(cat => cat.nombre === selectTheme.value);
         // guarda todas las preguntas de una categoria especifica
         questions = chosenTheme["preguntas"];
-        
         
         while (indexs.length < 5) {
             // genera numero aleatoria para elegir las preguntas

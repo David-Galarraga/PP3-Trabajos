@@ -1,0 +1,252 @@
+[
+    {
+        "nombre": "mono",
+        "emoticon": "🐒",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "gorila",
+        "emoticon": "🦍",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "orangutan",
+        "emoticon": "🦧",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "perro",
+        "emoticon": "🐕",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "gato",
+        "emoticon": "🐈",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "zorro",
+        "emoticon": "🦊",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "mapache",
+        "emoticon": "🦝",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "león",
+        "emoticon": "🦁",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "tigre",
+        "emoticon": "🐅",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "leopardo",
+        "emoticon": "🐆",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "caballo",
+        "emoticon": "🐎",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "cebra",
+        "emoticon": "🦓",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "ciervo",
+        "emoticon": "🦌",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "vaca",
+        "emoticon": "🐄",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "cerdo",
+        "emoticon": "🐖",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "carnero",
+        "emoticon": "🐏",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "oveja",
+        "emoticon": "🐑",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "cabra",
+        "emoticon": "🐐",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "camello",
+        "emoticon": "🐪",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "llama",
+        "emoticon": "🦙",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "jirafa",
+        "emoticon": "🦒",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "elefante",
+        "emoticon": "🐘",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "rinoceronte",
+        "emoticon": "🦏",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "hipopótamo",
+        "emoticon": "🦛",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "ratón",
+        "emoticon": "🐁",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "conejo",
+        "emoticon": "🐇",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "ardilla",
+        "emoticon": "🐿️",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "erizo",
+        "emoticon": "🦔",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "murciélago",
+        "emoticon": "🦇",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "oso",
+        "emoticon": "🐻",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "koala",
+        "emoticon": "🐨",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "panda",
+        "emoticon": "🐼",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "perezoso",
+        "emoticon": "🦥",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "nutria",
+        "emoticon": "🦦",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "zorrillo",
+        "emoticon": "🦨",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "canguro",
+        "emoticon": "🦘",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "pavo",
+        "emoticon": "🦃",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "pollo",
+        "emoticon": "🐓",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "pato",
+        "emoticon": "🦆",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "cisne",
+        "emoticon": "🦢",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "búho",
+        "emoticon": "🦉",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "flamenco",
+        "emoticon": "🦩",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "pájaro",
+        "emoticon": "🐦",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "pingüino",
+        "emoticon": "🐧",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "águila",
+        "emoticon": "🦅",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "loro",
+        "emoticon": "🦜",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "lobo",
+        "emoticon": "🐺",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "rana",
+        "emoticon": "🐸",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "cocodrilo",
+        "emoticon": "🐊",
+        "estado": "oculto"
+    },
+    {
+        "nombre": "tortuga",
+        "emoticon": "🐢",
+        "estado": "oculto"
+    }
+]
